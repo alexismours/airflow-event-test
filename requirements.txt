@@ -1,0 +1,5 @@
+dbt-core
+dbt-sqlite
+astronomer-cosmos
+apache-airflow-providers-sqlite
+pandas
